@@ -1,5 +1,5 @@
 name: currency_converter
-description: Currency converter with offline fallback rates.
+description: "Currency converter with live, cached and built-in rates, saved history and light/dark themes."
 publish_to: "none"
 version: 1.0.0+1
 
@@ -9,6 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  shared_preferences: ^2.2.0
   http: ^1.2.0
 
 dev_dependencies:
