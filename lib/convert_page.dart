@@ -111,15 +111,19 @@ class _ConvertPageState extends State<ConvertPage> {
             padding: const EdgeInsets.all(20),
             child: Column(
               children: [
-                Text(
-                  result == null
-                      ? 'Enter a valid amount'
-                      : '${formatNumber(result)} $_to',
-                  key: const Key('result'),
-                  textAlign: TextAlign.center,
-                  style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                        color: scheme.onPrimaryContainer,
-                      ),
+                Semantics(
+                  liveRegion: true,
+                  child: Text(
+                    result == null
+                        ? 'Enter a valid amount'
+                        : '${formatNumber(result)} $_to',
+                    key: const Key('result'),
+                    textAlign: TextAlign.center,
+                    style:
+                        Theme.of(context).textTheme.headlineMedium?.copyWith(
+                              color: scheme.onPrimaryContainer,
+                            ),
+                  ),
                 ),
                 const SizedBox(height: 4),
                 Text(

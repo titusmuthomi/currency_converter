@@ -115,4 +115,12 @@ void main() {
       ThemeMode.dark,
     );
   });
+
+  testWidgets('tapping another currency row selects it as target',
+      (tester) async {
+    await pumpApp(tester);
+    await tester.tap(find.byKey(const Key('other-GBP')));
+    await tester.pump();
+    expect(find.text('79.00 GBP'), findsOneWidget);
+  });
 }
